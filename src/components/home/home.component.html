@@ -1,0 +1,89 @@
+<c-container class="home-container">
+  <!-- Language Toggle Button -->
+  <div class="language-toggle">
+    <button 
+      cButton
+      color="primary"
+      size="lg"
+      class="language-btn" 
+      (click)="toggleLanguage()"
+    >
+      <span class="language-icon">🌐</span>
+      <span class="language-text">
+        {{ translateService.currentLang == 'ar' ? 'en' : 'العربية' }}
+      </span>
+    </button>
+  </div>
+
+  <!-- Welcome Section -->
+  <div class="welcome-section text-center mb-5">
+    <h1 class="display-4 fw-bold text-primary mb-3">
+      {{ 'HOME.WELCOME' | translate }}
+    </h1>
+    <p class="lead text-muted">
+      {{ 'HOME.DESCRIPTION' | translate }}
+    </p>
+  </div>
+
+  <!-- Logo Section -->
+  <div class="logo-wrapper">
+    <img
+      src="../../assets/images/logo-center.svg"
+      alt="Esnad Logo"
+      class="img-fluid w-75"
+    />
+  </div>
+
+  <!-- Stats Cards -->
+  <div class="stats-section mt-5">
+    <c-row class="g-4">
+      <c-col md="6" lg="3">
+        <c-card class="stat-card">
+          <div class="stat-icon">
+            <svg [cIcon]="icons.cilOptions" size="xl"></svg>
+          </div>
+          <div class="stat-content">
+            <h3>5,254</h3>
+            <p>{{ 'HOME.TOTAL_VISITS' | translate }}</p>
+          </div>
+        </c-card>
+      </c-col>
+      
+      <c-col md="6" lg="3">
+        <c-card class="stat-card">
+          <div class="stat-icon">
+            <svg [cIcon]="icons.cilChartPie" size="xl"></svg>
+          </div>
+          <div class="stat-content">
+            <h3>1,000</h3>
+            <p>{{ 'HOME.TOTAL_SALES' | translate }}</p>
+          </div>
+        </c-card>
+      </c-col>
+      
+      <c-col md="6" lg="3">
+        <c-card class="stat-card">
+          <div class="stat-icon">
+            <svg [cIcon]="icons.cilArrowTop" size="xl"></svg>
+          </div>
+          <div class="stat-content">
+            <h3>95%</h3>
+            <p>{{ 'HOME.VISITS_ACHIEVED' | translate }}</p>
+          </div>
+        </c-card>
+      </c-col>
+      
+      <c-col md="6" lg="3">
+        <c-card class="stat-card">
+          <div class="stat-icon">
+            <svg [cIcon]="icons.cilChartPie" size="xl"></svg>
+          </div>
+          <div class="stat-content">
+            <h3>75%</h3>
+            <p>{{ 'HOME.SALES_ACHIEVED' | translate }}</p>
+          </div>
+        </c-card>
+      </c-col>
+    </c-row>
+  </div>
+</c-container>

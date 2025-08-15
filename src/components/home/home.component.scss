@@ -1,0 +1,132 @@
+ .widget-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform-origin: center;
+    will-change: transform;
+  }
+  
+  .widget-hover:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+  }
+  
+  /* Remove any existing filter properties */
+  .widget-hover,
+  .widget-hover * {
+    filter: none !important;
+  }
+  
+  /* Basic widget styling */
+  c-widget-stat-a, c-widget-stat-b, c-widget-stat-f {
+    border-radius: 8px;
+  }
+  
+  c-col {
+    transition: all 0.3s ease;
+  }
+
+  .logo-wrapper {
+  display: flex;
+  justify-content: center;  /* horizontal centering */
+  align-items: center;      /* vertical centering */
+  height: 70vh;            /* full viewport height */
+}
+
+.home-container {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.language-toggle {
+  top: 2rem;
+  right: 2rem;
+  z-index: 10;
+}
+
+.language-toggle .btn.active {
+  background-color: var(--cui-primary);
+  color: white;
+  border-color: var(--cui-primary);
+}
+
+.welcome-section {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.stats-section {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  border: 1px solid #e9ecef;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.stat-icon {
+  color: var(--cui-primary);
+  margin-bottom: 1rem;
+}
+
+.stat-content h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--cui-primary);
+  margin-bottom: 0.5rem;
+}
+
+.stat-content p {
+  color: #6c757d;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* RTL Support */
+[dir="rtl"] .language-toggle {
+  right: auto;
+  left: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-container {
+    padding: 1rem;
+  }
+  
+  .language-toggle {
+    top: 1rem;
+    right: 1rem;
+  }
+  
+  [dir="rtl"] .language-toggle {
+    right: auto;
+    left: 1rem;
+  }
+  
+  .welcome-section h1 {
+    font-size: 2rem;
+  }
+  
+  .stat-card {
+    padding: 1.5rem;
+  }
+  
+  .stat-content h3 {
+    font-size: 2rem;
+  }
+}
